@@ -66,11 +66,6 @@
       descr: 今夕何夕，尽三千繁华，见此良人，皆虚梦一场
       avatar: https://cdn.jsdelivr.net/gh/Ginc-c/Ginc/Ginc.png
 
-    - name: 是非题
-      link: https://www.shifeiti.com/
-      descr: 记录生活，热爱跑步，学习 FPGA 中
-      avatar: https://other.shifeiti.com/logo/logo.png
-
     - name: 涛声依旧
       link: https://weekdaycare.cn/
       descr: 永远相信美好的事情即将发生
@@ -89,7 +84,7 @@
     - name: 染念
       link: https://dyedd.cn/
       descr: Big 高性能计算、small 前端…
-      avatar: https://bu.dusays.com/2023/01/30/63d77154b0839.jpg
+      avatar: https://dyedd.cn/avatar.jpg
 
     - name: Pil0tXia
       link: https://www.pil0txia.com/
@@ -109,7 +104,7 @@
     - name: 珂泽小站
       link: https://www.kezez.com/
       descr: 某全沾工程师的技术笔记和划水日常
-      avatar: https://jsd.onmicrosoft.cn/avatar/cb4d449db723ac9112d9734cc46ff68f?s=300&r=X&d=
+      avatar: https://cravatar.cn/avatar/d47c36eff7f7bb6c2ddd129bfec21cd3?s=600&r=G&d=
 
     - name: 天渺studio
       link: https://tianmiao.site
@@ -161,18 +156,10 @@
       link: https://devdocs.io
       avatar: https://img.onmicrosoft.cn/friends/t3.png
       descr: 编程手册速查
-    - name: MyFreeMusic
-      link: http://tool.liumingye.cn/music
-      avatar: https://img.onmicrosoft.cn/friends/t4.ico
-      descr: 看名字就知道,听歌的
     - name: MDN Web Docs
       link: https://developer.mozilla.org/zh-CN/docs/Learn
       avatar: https://img.onmicrosoft.cn/friends/t6.png
       descr: MDN 权威前端手册
-    - name: 映画图床
-      link: https://pic.onji.cn
-      avatar: https://img.onmicrosoft.cn/friends/t7.ico
-      descr: 聚合图床
     - name: 探姬的知识库
       link: https://www.yuque.com/probius
       avatar: https://img.onmicrosoft.cn/friends/f3.jpg
@@ -189,10 +176,6 @@
       link: https://pic.icodeq.com
       avatar: https://img.onmicrosoft.cn/friends/t10.png
       descr: 无需上传文件的多功能图片批量处理程序 v3.0
-    - name: 公共静态播放器
-      link: https://player.icodeq.com
-      avatar: https://img.onmicrosoft.cn/friends/t11.ico
-      descr: 提供一个尽可能全面的播放器来用开发者测试和日常使用。
 - class_name: 失联友链
   class_desc: 以下站点目前无法访问（域名过期、服务器停机或返回错误），折叠收起，仅作存档；如恢复访问可移回上方。
   link_list:
@@ -290,4 +273,9 @@
       link: https://javadocs.zkeq.xyz
       avatar: https://img.onmicrosoft.cn/code.png
       descr: 自己建的Java基础知识库.
+
+    - name: 是非题
+      link: https://www.shifeiti.com/
+      descr: 记录生活，热爱跑步，学习 FPGA 中
+      avatar: https://other.shifeiti.com/logo/logo.png
 
