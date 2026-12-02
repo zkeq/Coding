@@ -11,40 +11,10 @@
       avatar: https://img.onmicrosoft.cn/friends/f2.ico
       descr: Wk-Helper 大佬的博客.
 
-    - name: 探姬
-      link: https://blog.probius.xyz
-      avatar: https://img.onmicrosoft.cn/friends/f3.jpg
-      descr: 又一个大佬的博客.
-
-    - name: icodel's Blog
-      link: https://www.icodel.cn
-      avatar: https://img.onmicrosoft.cn/friends/f4.jpg
-      descr: icodel's Blog
-
-    - name: An Wen
-      link: https://blog.zytllt.cn
-      avatar: https://img.onmicrosoft.cn/friends/f5.png
-      descr: 三生三世安安稳稳,婷婷玉立花落花开,与世无争做好自己.        
-
-    - name: Pandolar
-      link: https://blog.pandolar.top
-      avatar: https://img.onmicrosoft.cn/friends/f6.jpg
-      descr: 我有旨酒，以燕乐嘉宾之心  
-
-    - name: 纳兰戏梦
-      link: https://derm.top
-      avatar: https://img.onmicrosoft.cn/friends/f7.jpg
-      descr: 从未落时开始，于伊洛时结束。
-
     - name: xcsoft
       link: https://blog.xsot.cn
       avatar: https://img.onmicrosoft.cn/friends/f8.jpg
       descr: 原諒我這一生不放縱愛自由
-
-    - name: 金桔猪
-      link: https://blog.learnonly.xyz
-      avatar: https://img.onmicrosoft.cn/friends/f9.jpg
-      descr: 猪猪的作品集
 
     - name: 喵喵小窝
       link: https://blog.hikariyo.net/
@@ -61,20 +31,10 @@
       descr: 正在建设中...
       avatar: https://img.onmicrosoft.cn/friends/wqr.jpeg
 
-    - name: Xlenco
-      link: https://blog.xlenco.top/
-      avatar: https://q1.qlogo.cn/g?b=qq&nk=1043865083&s=5
-      descr: 最好的地方,是没去过的地方。最好的时光，是回不来的时光。
-
     - name: 杜老师说
       link: https://dusays.com
       descr: 师者，传道，授业，解惑！
       avatar: https://img.onmicrosoft.cn/friends/f15.png
-
-    - name: Gahotx
-      link: https://gahotx.cn/
-      avatar: https://img.onmicrosoft.cn/friends/f16.jpg
-      descr: Don’t repeat yourself
 
     - name: 冷筱宇的小窝
       descr: 一个喜欢折腾的青年
@@ -96,86 +56,61 @@
 #       descr: 学习使我快乐!
 #       avatar: https://img.onmicrosoft.cn/friends/f19.ico
 
-    - name: 鹊 · 归
-      link: https://www.iquegui.com/
-      descr: 纪伯伦M4x 大佬 的博客
-      avatar: https://q1.qlogo.cn/g?b=qq&nk=1821475872&s=5
-
 #    - name: CtrlCVer
 #      link: https://swhcyx.com/
 #      descr: 掘金前端竞赛遇到的大佬
 #      avatar: https://swhcyx.com/avatar.png
-      
+
     # - name: 邵佳成
     #   link: https://blog.sjcblog.top/
     #   descr: 掘金前端竞赛遇到的又 1 个大佬
     #   avatar: https://p6-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/63e7c5a03f6e4fda9738328bccd4f6ba~tplv-k3u1fbpfcp-watermark.image
-      
-    - name: 心流
-      link: https://blog.panghai.top/
-      descr: 保持谨慎，保持乐观
-      avatar: https://blog.panghai.top/img/avatar.png
-      
+
     - name: 今夕何夕兮
       link: https://www.ginc.site/
       descr: 今夕何夕，尽三千繁华，见此良人，皆虚梦一场
       avatar: https://img.onmicrosoft.cn/friends/f21.png
-      
+
     - name: 是非题
       link: https://www.shifeiti.com/
       descr: 记录生活，热爱跑步，学习 FPGA 中
       avatar: https://other.shifeiti.com/logo/logo.png
-      
+
     - name: 涛声依旧
       link: https://weekdaycare.cn/
       descr: 永远相信美好的事情即将发生
       avatar: https://pic1.imgdb.cn/item/630c05de16f2c2beb1d86de2.jpg
-      
+
     - name: yiyun's Blog
       link: https://moeci.com
       descr: The stupid one is me
       avatar: https://moeci.com/images/avatar.png
-      
+
     # - name: Ryan's Blog
     #   link: https://www.moezz.cn
     #   descr: 脚踏实地,仰望星空
     #   avatar: https://mcdn.moezz.cn/avatar.jpg
-      
-    - name: 小城故事
-      link: https://www.webxc.ml
-      descr: 欢迎光临小城故事
-      avatar: https://npm.elemecdn.com/webxc/logo/logo.jpg
-            
+
     - name: bill
       link: http://1703.site
       descr: 分享网络干货和我的生活~
       avatar: https://s2.232232.xyz/static/117/2022/12/27-63aad8a6af8d4.png
-      
+
     - name: 染念
       link: https://dyedd.cn/
       descr: Big 高性能计算、small 前端…
       avatar: https://bu.dusays.com/2023/01/30/63d77154b0839.jpg
-      
-    - name: SKYRE NOTE
-      link: https://note.ifoxhui.com/
-      descr: SKYRE的笔记空间
-      avatar: https://webstatic.ies.ifoxhui.com/image/note.ifoxhui.com/beautify/avatar.webp
-      
-    - name: 卓越笔记
-      link: https://xieboke.net/
-      descr: 十年之约群友。
-      avatar: https://img.onmicrosoft.cn/friends/f22.png
-    
+
     - name: Pil0tXia
       link: https://www.pil0txia.com/
       descr: 十年之约群友。
       avatar: https://static.pil0txia.com/assets/03_3_600p.webp
-      
+
     - name: 大蛋糕的烘焙坊
       link: https://lihaoyu.cn
       descr: 也许我们会分别，但我们将永远不会忘记彼此
       avatar: https://blog-api.lihaoyu.cn/avatar
-      
+
     - name: 王书展
       link: https://www.520.nu
       descr: 一个老实的运维人
@@ -190,7 +125,7 @@
       link: https://www.kezez.com/
       descr: 某全沾工程师的技术笔记和划水日常
       avatar: https://jsd.onmicrosoft.cn/avatar/cb4d449db723ac9112d9734cc46ff68f?s=300&r=X&d=
-    
+
     - name: 天渺studio
       link: https://tianmiao.site
       descr: 天渺工作室的小站
@@ -200,6 +135,12 @@
       link: https://blog.elykia.cn/
       descr: 致以无暇之人
       avatar: https://bu.dusays.com/2024/10/25/671b50dc2dd2b.png
+
+    - name: 江硕
+      link: https://gz.jx1314.cc
+      avatar: https://yunxiaoquan-1259323713.cos.ap-chengdu.myqcloud.com/2025/12/20251222050918327.png
+      descr: 慕然回首，那人却在，灯火阑珊处~
+
 
 - class_name: 网站
   class_desc: 一些很有用处的网站.
@@ -264,3 +205,71 @@
       link: https://player.icodeq.com
       avatar: https://img.onmicrosoft.cn/friends/t11.ico
       descr: 提供一个尽可能全面的播放器来用开发者测试和日常使用。
+- class_name: 失联友链
+  class_desc: 以下站点目前无法访问（域名过期、服务器停机或返回错误），折叠收起，仅作存档；如恢复访问可移回上方。
+  link_list:
+    - name: 探姬
+      link: https://blog.probius.xyz
+      avatar: https://img.onmicrosoft.cn/friends/f3.jpg
+      descr: 又一个大佬的博客.
+
+    - name: icodel's Blog
+      link: https://www.icodel.cn
+      avatar: https://img.onmicrosoft.cn/friends/f4.jpg
+      descr: icodel's Blog
+
+    - name: An Wen
+      link: https://blog.zytllt.cn
+      avatar: https://img.onmicrosoft.cn/friends/f5.png
+      descr: 三生三世安安稳稳,婷婷玉立花落花开,与世无争做好自己.        
+
+    - name: Pandolar
+      link: https://blog.pandolar.top
+      avatar: https://img.onmicrosoft.cn/friends/f6.jpg
+      descr: 我有旨酒，以燕乐嘉宾之心  
+
+    - name: 纳兰戏梦
+      link: https://derm.top
+      avatar: https://img.onmicrosoft.cn/friends/f7.jpg
+      descr: 从未落时开始，于伊洛时结束。
+
+    - name: 金桔猪
+      link: https://blog.learnonly.xyz
+      avatar: https://img.onmicrosoft.cn/friends/f9.jpg
+      descr: 猪猪的作品集
+
+    - name: Xlenco
+      link: https://blog.xlenco.top/
+      avatar: https://q1.qlogo.cn/g?b=qq&nk=1043865083&s=5
+      descr: 最好的地方,是没去过的地方。最好的时光，是回不来的时光。
+
+    - name: Gahotx
+      link: https://gahotx.cn/
+      avatar: https://img.onmicrosoft.cn/friends/f16.jpg
+      descr: Don’t repeat yourself
+
+    - name: 鹊 · 归
+      link: https://www.iquegui.com/
+      descr: 纪伯伦M4x 大佬 的博客
+      avatar: https://q1.qlogo.cn/g?b=qq&nk=1821475872&s=5
+
+    - name: 心流
+      link: https://blog.panghai.top/
+      descr: 保持谨慎，保持乐观
+      avatar: https://blog.panghai.top/img/avatar.png
+
+    - name: 小城故事
+      link: https://www.webxc.ml
+      descr: 欢迎光临小城故事
+      avatar: https://npm.elemecdn.com/webxc/logo/logo.jpg
+
+    - name: SKYRE NOTE
+      link: https://note.ifoxhui.com/
+      descr: SKYRE的笔记空间
+      avatar: https://webstatic.ies.ifoxhui.com/image/note.ifoxhui.com/beautify/avatar.webp
+
+    - name: 卓越笔记
+      link: https://xieboke.net/
+      descr: 十年之约群友。
+      avatar: https://img.onmicrosoft.cn/friends/f22.png
+

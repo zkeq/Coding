@@ -63,7 +63,8 @@
                 </div>`
             -
 
-          - result += `${className}${classDesc} <div class="flink-list">${listResult}</div>`
+          - const isDead = i.class_name === '失联友链'
+          - result += isDead ? `<details class="flink-dead"><summary>失联友链（${i.link_list.length} 个站点目前无法访问，点击展开）</summary>${classDesc}<div class="flink-list">${listResult}</div></details>` : `${className}${classDesc} <div class="flink-list">${listResult}</div>`
 
         - pageContent = result + pageContent
     != pageContent
