@@ -7,24 +7,19 @@
 #   name: link || iconp2671062609
 
 menu:
-    个人项目 || fas fa-folder-open:
+    Zkeq Projects || fas fa-folder-open:
       BLOCKWORLD - 方块世界: https://minecraft.dev-tool.cool/ || fas fa-cube
       Vibe Cook - 跟着做就会: https://cook.corerevive.cn/ || fas fa-utensils
       个人财务全息推演 APP: https://finance.corerevive.cn/ || fas fa-chart-line
       Live Room - 线上音乐现场: https://livehouse.dev-tool.cool/ || fas fa-music
       Zkeq Projects: https://zkeq-projects.dev-tool.cool/ || fas fa-rocket
     # Evolution Host: https://evolution-host.com || fas fa-rocket-launch
-    Public Service ||  fa-solid fa-bolt-auto:
+    Tools & Service || fas fa-screwdriver-wrench:
       Pic Tools: https://pic.icodeq.com/ || fa-solid fa-image
       渺软 公益 CDN: https://cdn.onmicrosoft.cn || fa-solid fa-earth-americas
-    Tools || fas fa-screwdriver-wrench:
       BING Wallpaper: /bing/ || fas fa-image-polaroid
       每日早报: https://news.icodeq.com || fas fa-newspaper
-    Ideal Plan || fas fa-paper-plane:
-      追梦计划 : https://dream-plan.cn || fas fa-school
-      追星计划 : https://www.zkeq.xyz || fas fa-music
-    Friends || fas fa-users:
-      友情链接: /link/ || fas fa-heart
+    友情链接: /link/ || fas fa-heart
     开往: https://www.travellings.cn/go.html  || fas fa-subway
     # CopyRight: /about/ || fas fa-archive
   # Home: / || fas fa-home
