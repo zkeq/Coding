@@ -70,6 +70,17 @@ beautify()
   word-wrap: break-word
   overflow-wrap: break-word
 
+  &.post-content
+    p,
+    li
+      line-height: 1.8
+
+    > p
+      margin-bottom: 12px
+
+    table img
+      margin-bottom: 6px
+
   a
     color: $theme-link-color
 

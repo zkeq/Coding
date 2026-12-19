@@ -1,7 +1,7 @@
 ---
 title: 开源 Pilothouse｜一张架构图管十几个项目，手机上用 AI 排障，一键生成 Codex 工单
 date: 2026-12-19 22:11:48
-updated: 2026-12-19 22:11:48
+updated: 2026-12-19 22:20:19
 tags: [Pilothouse, 开源, 自托管, 运维监控, AI, DeepSeek, Codex]
 categories: [A置顶文章, 工具]
 description: 为了少切几个后台，我做了开源运维面板 Pilothouse。一张架构图串起十几个项目的域名、CDN、服务器和容器。收到告警后，我在手机上让 DeepSeek 查日志、核对部署版本，再把排查结果一键整理成工单，交给本地 Codex 修复。
@@ -21,10 +21,10 @@ sticky: 8
 
 **[在线体验，无需登录](https://server.dev-tool.cool/?demo=1)** · [GitHub 源码](https://github.com/zkeq/Pilothouse)
 
-| [![首页 · 亮色](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/overview-809bfe6fb9.png)](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/overview-809bfe6fb9.png)<br>**首页 · 亮色** | [![首页 · 暗色](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/overview-dark-d4244384d4.png)](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/overview-dark-d4244384d4.png)<br>**首页 · 暗色** | [![项目架构](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/project-1c45ce578b.png)](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/project-1c45ce578b.png)<br>**项目架构** |
+| ![首页 · 亮色](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/overview-809bfe6fb9.png)**首页 · 亮色** | ![首页 · 暗色](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/overview-dark-d4244384d4.png)**首页 · 暗色** | ![项目架构](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/project-1c45ce578b.png)**项目架构** |
 | :---: | :---: | :---: |
-| [![前端资源详情](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/resource-eb304a0c05.png)](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/resource-eb304a0c05.png)<br>**前端资源详情** | [![CDN 用量详情](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/cdn-9b55ce6d23.png)](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/cdn-9b55ce6d23.png)<br>**CDN 用量详情** | [![服务器列表](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/servers-519c911512.png)](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/servers-519c911512.png)<br>**服务器列表** |
-| [![服务器资源监控](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/host-889c74b870.png)](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/host-889c74b870.png)<br>**服务器资源监控** | [![运维分享看板](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/status-fc50bfba6f.png)](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/status-fc50bfba6f.png)<br>**运维分享看板** | [![故障工单](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/ticket-a76d2ff8af.png)](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/ticket-a76d2ff8af.png)<br>**故障工单** |
+| ![前端资源详情](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/resource-eb304a0c05.png)**前端资源详情** | ![CDN 用量详情](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/cdn-9b55ce6d23.png)**CDN 用量详情** | ![服务器列表](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/servers-519c911512.png)**服务器列表** |
+| ![服务器资源监控](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/host-889c74b870.png)**服务器资源监控** | ![运维分享看板](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/status-fc50bfba6f.png)**运维分享看板** | ![故障工单](https://pps-cos.onmicrosoft.cn/pilothouse/screenshots/ticket-a76d2ff8af.png)**故障工单** |
 
 以上均为演示数据，点击任意截图可查看 2K 原图。
 
